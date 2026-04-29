@@ -296,10 +296,37 @@ export default function App() {
         </div>
       </main>
 
-      <footer className="mx-auto max-w-7xl px-4 pb-8">
-        <p className="text-center text-xs text-slate-500">
-          This calculator is for educational purposes only and does not constitute financial advice.
-        </p>
+      <footer className="border-t border-slate-700/50 mt-4">
+        <div className="mx-auto max-w-7xl px-4 py-6 flex flex-col items-center gap-3 sm:flex-row sm:justify-between">
+          <p className="text-xs text-slate-500">
+            This calculator is for educational purposes only and does not constitute financial advice.
+          </p>
+          <div className="flex items-center gap-4">
+            <span className="text-xs text-slate-400">
+              Built by{' '}
+              <span className="font-medium text-slate-300">Saksham Nagpal</span>
+              {' '}using{' '}
+              <span className="font-medium text-slate-300">Claude</span>
+            </span>
+            <span className="text-slate-700">|</span>
+            <a
+              href="https://www.linkedin.com/in/sakshamnagpal/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-xs text-slate-400 hover:text-slate-200 transition-colors"
+            >
+              LinkedIn
+            </a>
+            <a
+              href="https://github.com/sakshamnagpal"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-xs text-slate-400 hover:text-slate-200 transition-colors"
+            >
+              GitHub
+            </a>
+          </div>
+        </div>
       </footer>
     </div>
   )
